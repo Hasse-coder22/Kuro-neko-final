@@ -916,3 +916,19 @@ footer {
 
 
 
+
+
+/* ===== MENÚ: ajuste para más enlaces (Covers, Microdermal, Gift Cards) ===== */
+@media (min-width: 769px) {
+    .nav-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+    .nav-menu {
+        gap: 0 20px;
+    }
+}

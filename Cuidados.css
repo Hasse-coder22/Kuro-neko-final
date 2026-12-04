@@ -23,7 +23,6 @@
         }
 
         html { 
-            scroll-behavior: smooth; 
             scroll-padding-top: 80px;
         }
 
@@ -528,4 +527,25 @@
         font-size: 12px;
         padding: 8px 12px;
     }
+
+html {
+    scroll-behavior: auto !important;
+}
+
+body :not(button):not(button *):not(.btn):not(.btn *):not(.back-to-top):not(.back-to-top *):not(.back-to-home):not(.back-to-home *):not(.whatsapp-float):not(.whatsapp-float *):not(.social-links a):not(.social-links a *),
+body :not(button):not(button *):not(.btn):not(.btn *):not(.back-to-top):not(.back-to-top *):not(.back-to-home):not(.back-to-home *):not(.whatsapp-float):not(.whatsapp-float *):not(.social-links a):not(.social-links a *)::before,
+body :not(button):not(button *):not(.btn):not(.btn *):not(.back-to-top):not(.back-to-top *):not(.back-to-home):not(.back-to-home *):not(.whatsapp-float):not(.whatsapp-float *):not(.social-links a):not(.social-links a *)::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+}
+
+body [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+body :not(button):not(button *):not(.btn):not(.btn *):not(.back-to-top):not(.back-to-top *):not(.back-to-home):not(.back-to-home *):not(.whatsapp-float):not(.whatsapp-float *):not(.social-links a):not(.social-links a *):hover {
+    transform: none !important;
+}
 
